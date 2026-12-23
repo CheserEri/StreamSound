@@ -58,3 +58,11 @@ desktop.ini
 *.iml
 *.swp
 *~
+
+# Android / Gradle
+.gradle/
+.kotlin/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
